@@ -8,7 +8,7 @@ Developed by **Kletos Koinonia**.
 
 ---
 
-## What's inside
+## What's inside 
 
 - **Vocabulary** — the most frequent words first, in sets of 20, with spaced review (words come back after 1, 3, 7, 14, 30… days) and an optional daily limit.
 - **Lessons** — 12 Greek and 10 Hebrew grammar lessons, explained in plain words with real verses. Thousands of questions are generated from the biblical text itself, so every drill is different; a mastery test (85% to pass) and refreshers keep it learned.
